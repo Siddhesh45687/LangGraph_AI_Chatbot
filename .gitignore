@@ -1,0 +1,30 @@
+
+# Python virtual environment
+env/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables and API keys
+.env
+.env.*
+
+# Allow example environment file
+!.env.example
+
+# Local database files
+chatbot.db
+chatbot.db-shm
+chatbot.db-wal
+
+# RAG generated storage
+rag_store/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/

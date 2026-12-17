@@ -1,0 +1,28 @@
+# ChatGPT-inspired minimal dark theme
+[theme]
+base = "dark"
+primaryColor = "#0f8c6c"
+backgroundColor = "#212121"
+secondaryBackgroundColor = "#2f2f2f"
+codeBackgroundColor = "#1a1a1a"
+textColor = "#ececec"
+linkColor = "#34d399"
+borderColor = "#3a3a3a"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "10px"
+buttonRadius = "8px"
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 15
+codeFontSize = "0.875rem"
+linkUnderline = false
+
+[theme.sidebar]
+backgroundColor = "#171717"
+secondaryBackgroundColor = "#262626"
+codeBackgroundColor = "#212121"
+textColor = "#ececec"
+borderColor = "#2e2e2e"
+primaryColor = "#0f8c6c"
