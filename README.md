@@ -132,6 +132,14 @@ python -m streamlit run streamlit_frontend_database.py   # Stage 2: SQLite chat 
 
 ---
 
+## 🚀 Live Demo
+
+🌐 **Try the chatbot here:** [LangGraph AI Chatbot – Live Demo](https://langgraph-ai-chatbot-siddhesh.streamlit.app/)
+
+Experience the deployed AI assistant with conversational chat, persistent chat history, PDF-based RAG, agent tools, and voice interaction.
+
+---
+
 ## Troubleshooting
 
 - **`ModuleNotFoundError: No module named 'langgraph'` when typing `streamlit run ...`:**
@@ -139,4 +147,4 @@ python -m streamlit run streamlit_frontend_database.py   # Stage 2: SQLite chat 
 - **`GOOGLE_API_KEY is missing`:**
   Add `GOOGLE_API_KEY=...` to `.env` in this folder and restart, or paste it into **API & tracing** in the sidebar for the active session.
 - **Voice transcription fails without `GOOGLE_API_KEY`:**
-  Add `GOOGLE_API_KEY` (used for Gemini multimodal transcription) or ensure `SpeechRecognition` is installed with internet access for the Google Speech fallback.
+  Add `GOOGLE_API_KEY` (used for Gemini multimodal transcription) or ensure `SpeechRecognition` is installed with internet access for the Google Speech fallback.\
